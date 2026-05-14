@@ -4,4 +4,4 @@ A small collection of tutorials for designers and developers learning GitHub wor
 
 ## Contents
 
-- (coming soon) Anatomy of a Pull Request
+- [Anatomy of a Pull Request](docs/anatomy-of-a-pull-request.md)
